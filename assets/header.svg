@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Manasvi Mittal</title>
+  <desc id="desc">Data Engineer, Data Analyst, Data Scientist, Software Engineer. M.S. Data Analytics Engineering, Northeastern University.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.55" stop-color="#1e2a78"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="300" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .name  { font: 700 64px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #ffffff; letter-spacing: -1px; }
+    .role  { font: 600 22px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #67e8f9; }
+    .sep   { fill: #a78bfa; font-weight: 400; }
+    .sub   { font: 400 19px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+    .b { transform-box: fill-box; transform-origin: bottom; animation: grow 1.4s ease-out both; }
+    .b2 { animation-delay: .15s; } .b3 { animation-delay: .3s; } .b4 { animation-delay: .45s; } .b5 { animation-delay: .6s; } .b6 { animation-delay: .75s; }
+    .line { stroke-dasharray: 600; stroke-dashoffset: 600; animation: draw 2.4s 1s ease-out forwards; }
+    .fc   { opacity: 0; animation: fade 1s 3s forwards; }
+    .dot  { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes grow  { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+    @keyframes draw  { to { stroke-dashoffset: 0; } }
+    @keyframes fade  { to { opacity: 1; } }
+    @keyframes pulse { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+
+    <!-- soft glows -->
+    <circle cx="1080" cy="40" r="170" fill="#22d3ee" opacity="0.10"/>
+    <circle cx="160" cy="300" r="190" fill="#8b5cf6" opacity="0.12"/>
+
+    <!-- faint grid -->
+    <g stroke="#ffffff" stroke-opacity="0.05">
+      <path d="M900 60H1150M900 110H1150M900 160H1150M900 210H1150M900 250H1150"/>
+    </g>
+
+    <!-- bar chart -->
+    <g fill="url(#bar)">
+      <rect class="b"    x="920"  y="190" width="26" height="60"  rx="5"/>
+      <rect class="b b2" x="958"  y="165" width="26" height="85"  rx="5"/>
+      <rect class="b b3" x="996"  y="175" width="26" height="75"  rx="5"/>
+      <rect class="b b4" x="1034" y="135" width="26" height="115" rx="5"/>
+      <rect class="b b5" x="1072" y="110" width="26" height="140" rx="5"/>
+      <rect class="b b6" x="1110" y="90"  width="26" height="160" rx="5"/>
+    </g>
+
+    <!-- trend line + dashed forecast -->
+    <path class="line" d="M933 170 L971 145 L1009 152 L1047 112 L1085 88 L1123 66" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="fc" d="M1123 66 L1158 46" fill="none" stroke="#a78bfa" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/>
+    <circle class="dot" cx="1158" cy="46" r="6" fill="#a78bfa"/>
+
+    <!-- text -->
+    <text class="name" x="70" y="122">Manasvi Mittal</text>
+
+    <text class="role" x="72" y="176">Data Engineer<tspan class="sep"> | </tspan>Data Analyst<tspan class="sep"> | </tspan>Data Scientist<tspan class="sep"> | </tspan>Software Engineer</text>
+
+    <rect x="72" y="214" width="96" height="4" rx="2" fill="url(#accent)"/>
+    <text class="sub" x="72" y="252">M.S. Data Analytics Engineering · Northeastern University</text>
+  </g>
+</svg>
