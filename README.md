@@ -103,6 +103,8 @@ A hospital management system spanning relational, document and graph databases.
 
 ## 💼 Experience
 
+**Software Engineer III** · August 2023 – Present
+
 **Data Scientist** · June 2020 – December 2020
 
 ---
